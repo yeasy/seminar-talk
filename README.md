@@ -17,7 +17,7 @@ Some technical slides on hyperledger project, community, fabric arch, design, de
 
 ## Seminars
 
-### [Hyperledger Global Forum in Phoenix, Mar 2020](hyperledger-global-forum-20200304)
+### [Hyperledger Global Forum in Phoenix, Mar 2020](hyperledger-global-forum-20200304/HGF2020-v2.0.pdf)
 Share practical requirements, challenges and best practices in using hyperledger fabric to implement blockchain platforms.
 
 ### [Hyperledger Meetup Beijing, May 2018](hyperledger-meetup-20180527)
